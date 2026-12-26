@@ -1,0 +1,7 @@
+{
+  "pipeline": "orders_daily",
+  "retries": 2,
+  "sources": ["orders", "customers"],
+  "target": {"schema": "curated", "table": "orders"},
+  "tags": {"env": "dev"}
+}

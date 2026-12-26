@@ -1,0 +1,6 @@
+{
+  "retries": 4,
+  "sources": ["payments"],
+  "target": {"table": "orders_v2", "format": "parquet"},
+  "schedule": "0 2 * * *"
+}
